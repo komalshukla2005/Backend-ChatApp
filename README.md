@@ -125,9 +125,3 @@ The application includes comprehensive error handling:
 - Authentication errors (401)
 - Not found errors (404)
 - Server errors (500)
-
-## 🔮 Future Enhancements
-
-- [ ] Message encryption
-- [ ] Push notifications
-- [ ] Message search functionality
